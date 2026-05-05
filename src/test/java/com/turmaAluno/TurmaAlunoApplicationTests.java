@@ -1,0 +1,13 @@
+package com.turmaAluno;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class TurmaAlunoApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
